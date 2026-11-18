@@ -13,6 +13,7 @@
 | **Decision** | 人对一组 Idea 的取舍（选中/优先级/备注），驱动 W |
 | **Workflow Spec** | 由 Decision 生成、可交给执行器的工作流关键指令（DBOW 的 W） |
 | **Microfirm** | 一人公司运营层（`@aidbow/microfirm`）：1 个自然人 + N 个 Agent 的最小公司壳——值班编排 / 任务队列 / 日报留痕，DBOW 的 W 环节执行器扩展 |
+| **GSTL** | 目标推进循环层（`@aidbow/gstl`）：Goal-Strategy-Task-Loop 八阶段引擎——Agent 定期开会追 GOAL，状态采集 / GAP 审核 / 策略会议 / 任务分解 / 节点回顾 / 监控官反馈，循环直到达标；DBOW 的 W 环节闭环执行器 |
 | **Package** | 一个可独立版本化的能力单元（`@aidbow/<name>`） |
 
 ## 1. 数据模型（语言无关，实现可用 JSON 序列化）

@@ -2,10 +2,11 @@
 import subprocess, sys, pathlib
 root = pathlib.Path(__file__).parent
 jobs = [
-    ("core",     root/"packages/core"),
-    ("p-system", root/"packages/p-system"),
-    ("prompts",  root/"packages/prompts"),
-    ("harness",  root/"packages/harness"),
+    ("core",     root/ "packages/core"),
+    ("p-system", root/ "packages/p-system"),
+    ("prompts",  root/ "packages/prompts"),
+    ("harness",  root/ "packages/harness"),
+    ("gstl",     root/ "packages/gstl"),
     ("integration", root),
 ]
 fail = 0
